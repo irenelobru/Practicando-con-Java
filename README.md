@@ -17,3 +17,6 @@ Se piden dos números (altura y ancho) para representar un cuadrado.
 
 ## 🎮Juego 5
 Se piden dos números (altura y ancho) para representar un triángulo.
+
+## ❗Información sobre la visualización
+Este pequeño proyecto se ha hecho con VS Code y la extensión para ejecutar Java en la consola.
