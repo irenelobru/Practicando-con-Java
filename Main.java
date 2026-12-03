@@ -179,6 +179,10 @@ public class Main {
                             System.out.println("You can't divide by 0.");
                             return;
                         }break;
+                    
+                    default:
+                        System.out.println("Invalid operation. Try again.");
+                        return;
             }
             System.out.println("The result is " + result + ".");
         }
