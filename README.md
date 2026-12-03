@@ -19,4 +19,4 @@ Se piden dos números (la altura y el ancho) para representar un cuadrado.
 Se pide un número (la altura) para representar un triángulo.
 
 ## ❗Información sobre la visualización
-Este pequeño proyecto se ha hecho con VS Code y la extensión para ejecutar Java en la consola.
+Este pequeño proyecto se ha hecho con VS Code y la extensión para ejecutar Java en la consola, además de la instalación del JDK para la correcta visualización del código ejecutado.
