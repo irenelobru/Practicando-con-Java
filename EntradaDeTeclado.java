@@ -20,6 +20,7 @@ public class EntradaDeTeclado {
 
     public void pedirEntradaNumero() {
         entradaTeclado2 = entradaEscaner.nextInt();
+        entradaEscaner.nextLine();
     }
 
     public String getEntrada1() {
