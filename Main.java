@@ -67,10 +67,10 @@ public class Main {
                 break;
         }
     
-    } 
-        // FUNCIONES
-        
+    }         
         }
+
+        // METHODS
 
         /**
              * Compare two integers and determine whether a is greater than, less than, or equal to b.
