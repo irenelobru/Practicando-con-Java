@@ -1,33 +1,33 @@
 public class Main {
     public static void main (String[]args){
-        EntradaDeTeclado keyboard = new EntradaDeTeclado();
+        Keyboard keyboard = new Keyboard();
 
         String name = "";
         int option = 0;
         boolean running = true;
         
-        System.out.println("Bienvenid@ a este programa. Antes de empezar, ¿cómo te llamas?");
-        keyboard.pedirEntradaTexto();
-        name = keyboard.getEntrada1();
+        System.out.println("Welcome to the programme. Before you begin, what's your name?");
+        keyboard.requestTextInput();
+        name = keyboard.getInput1();
         
-        System.out.println("Encantado de conocerte, " + name + ".");
+        System.out.println("Nice to me you, " + name + ".");
         System.out.println();
-        System.out.println("Te presento el menú de opciones, donde puedes elegir a qué juego vas a jugar.");
+        System.out.println("I present you with the options menu, where you can choose which game you are going to play.");
         System.out.println();
         
         while (running) {
-        System.out.println("M E N Ú:");
-        System.out.println("1. Compara dos números");
-        System.out.println("2. Par o impar");
-        System.out.println("3. Haz una operación con dos números");
-        System.out.println("4. Altura y ancho de un cuadrado");
-        System.out.println("5. Altura de un triángulo");
-        System.out.println("6. Salir");
+        System.out.println("M E N U:");
+        System.out.println("1. Compare two numbers");
+        System.out.println("2. Even or odd");
+        System.out.println("3. Perform an operation with two numbers");
+        System.out.println("4. Height and width of a square");
+        System.out.println("5. Height of a triangle");
+        System.out.println("6. Exit");
         System.out.println();
         
-        System.out.println("Elige una opción:");
-        keyboard.pedirEntradaNumero();
-        option = keyboard.getEntrada2();
+        System.out.println("Choose an option:");
+        keyboard.requestNumberInput();
+        option = keyboard.getInput2();
         
         switch (option){
             
@@ -57,87 +57,87 @@ public class Main {
                  break;
                  
             case 6:
-                System.out.println("Gracias por jugar. ¡Nos vemos pronto!");
+                System.out.println("Thank you for playing. See you soon!");
                 running = false;
                 break;
             
             default:
-                System.out.println("Respuesta inválida. Inténtalo de nuevo.");
+                System.out.println("Invalid input. Try again.");
                 System.out.println();
                 break;
         }
     
     } 
-             
+        // FUNCIONES
         
         }
 
         /**
-             * Compara dos números enteros y determinar si a es mayor, menor o igual que b.
+             * Compare two integers and determine whether a is greater than, less than, or equal to b.
              * 
-             * @param a es el primer número entero escrito por teclado.
-             * @param b es el segundo número entero escrito por teclado.
+             * @param a is the first integer entered using the keyboard.
+             * @param b is the second integer entered using the keyboard.
              * 
              */
 
         public static void CompareNumbers(){
-            EntradaDeTeclado keyboard = new EntradaDeTeclado();
+            Keyboard keyboard = new Keyboard();
 
             int a = 0;
             int b = 0;
         
-            System.out.println("Escribe un número entero.");
-            keyboard.pedirEntradaNumero();
-            a = keyboard.getEntrada2();
+            System.out.println("Write an integer.");
+            keyboard.requestNumberInput();
+            a = keyboard.getInput2();
         
-            System.out.println("Escribe un segundo número entero.");
-            keyboard.pedirEntradaNumero();
-            b = keyboard.getEntrada2();
+            System.out.println("Write a second integer.");
+            keyboard.requestNumberInput();
+            b = keyboard.getInput2();
         
             if (a > b){
-                System.out.println(a + " es mayor que " + b + ".");
+                System.out.println(a + " is greater than " + b + ".");
 
             }else if (a < b){
-                System.out.println(a + " es menor que " + b +".");
+                System.out.println(a + " is less than " + b +".");
 
             }else {
-                System.out.println("Los números son iguales.");
+                System.out.println("The numbers are equal.");
             }
         }
         
         /**
-         * Indica si un número es par o impar.
+         * Indicates if the number is even or odd.
          * 
-         * @param a es el número entero pedido por teclado.
+         * @param a is the first integer entered using the keyboard.
+         * 
          */
 
         public static void EvenOdd(){
-            EntradaDeTeclado keyboard = new EntradaDeTeclado();
+            Keyboard keyboard = new Keyboard();
 
             int num = 0; 
                 
-            System.out.println("Escribe un número entero.");
-            keyboard.pedirEntradaNumero();
-            num = keyboard.getEntrada2();
+            System.out.println("Write an integer.");
+            keyboard.requestNumberInput();
+            num = keyboard.getInput2();
         
             if (num % 2 == 0){
             
-                System.out.println(num + " es par.");
+                System.out.println(num + " is even.");
             }else {
-                System.out.println(num + " es impar.");}
+                System.out.println(num + " is odd.");}
         }
        
         /**
-         * Se piden dos números por teclado y un signo de operación matemática para hacer el cálculo.
+         * Two numbers and a mathematical operator are requested using the keyboard to perform the calculation.
          * 
-         * @param a es el primer número pedido.
-         * @param b es el segundo número pedido.
+         * @param a is the first number requested.
+         * @param b is the second number requested.
+         * 
          */
 
-        // REVISAR LAS OPERACIONES 
-
         public static void Operation(){
-            EntradaDeTeclado keyboard = new EntradaDeTeclado();
+            Keyboard keyboard = new Keyboard();
 
             int a = 0;
             int b = 0;
@@ -146,17 +146,17 @@ public class Main {
         
             double result = 0;
         
-            System.out.println("Escribe un número entero.");
-            keyboard.pedirEntradaNumero();
-            a = keyboard.getEntrada2();
+            System.out.println("Write an integer.");
+            keyboard.requestNumberInput();
+            a = keyboard.getInput2();
         
-            System.out.println("Escribe un segundo número entero.");
-            keyboard.pedirEntradaNumero();
-            b = keyboard.getEntrada2();
+            System.out.println("Write a second integer.");
+            keyboard.requestNumberInput();
+            b = keyboard.getInput2();
         
-            System.out.println("Escribe + para sumar, - para restar, * para multiplicar y / para dividir.");
-            keyboard.pedirEntradaTexto();
-            op = keyboard.getEntrada1();
+            System.out.println("Enter + to add, - to subtract, * to multiply and / to divide.");
+            keyboard.requestTextInput();
+            op = keyboard.getInput1();
                 
                 switch (op){
                 
@@ -176,34 +176,34 @@ public class Main {
                         if (b != 0){
                             result = (double) a / b;
                         }else {
-                            System.out.println("No puedes dividir entre 0.");
+                            System.out.println("You can't divide by 0.");
                             return;
                         }break;
             }
-            System.out.println("El resultado es " + result + ".");
+            System.out.println("The result is " + result + ".");
         }
         
         /**
-         * Se piden dos números, la altura y el ancho, para hacer un cuadrado.
+         * Two numbers are requested, the height and the width, to make a square.
          * 
-         * @param a es la altura.
-         * @param b es el ancho.
+         * @param a is the height.
+         * @param b is the width.
          * 
          */
 
         public static void Square(){
-            EntradaDeTeclado keyboard = new EntradaDeTeclado();
+            Keyboard keyboard = new Keyboard();
 
             int a = 0;
             int b = 0;
           
-            System.out.println("Escribe la altura del cuadrado.");
-            keyboard.pedirEntradaNumero();
-            a = keyboard.getEntrada2();
+            System.out.println("Write the height of the square.");
+            keyboard.requestNumberInput();
+            a = keyboard.getInput2();
         
-            System.out.println("Escribe el ancho del cuadrado.");
-            keyboard.pedirEntradaNumero();
-            b = keyboard.getEntrada2();
+            System.out.println("Write the width of the square.");
+            keyboard.requestNumberInput();
+            b = keyboard.getInput2();
         
             for (int i = 1; i <= a ; i++){
                 for (int j = 1; j <= b; j++){
@@ -214,20 +214,20 @@ public class Main {
         }
         
         /**
-         * Se pide un número, la altura, para hacer un triángulo.
+         * A number is requested, the height, to make a triangle.
          * 
-         * @param a es la altura.
+         * @param a is the height.
          * 
          */
 
         public static void Triangle(){
-            EntradaDeTeclado keyboard = new EntradaDeTeclado();
+            Keyboard keyboard = new Keyboard();
 
             int a = 0;
                        
-            System.out.println("Escribe la altura del triángulo.");
-            keyboard.pedirEntradaNumero();
-            a = keyboard.getEntrada2();
+            System.out.println("Write the height of the triangle.");
+            keyboard.requestNumberInput();
+            a = keyboard.getInput2();
         
            
             for (int i = 1; i <= a ; i++){

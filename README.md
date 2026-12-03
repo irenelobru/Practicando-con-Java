@@ -1,22 +1,23 @@
-# 💻 Ejercicios para practicar Java
-En este programa, se han incluido 5 juegos básicos y sencillos como práctica y aprendizaje del uso de Java.
+# 💻 Exercises to practise Java
+In this programme, there are 5 basic and simple games included as a way to practise and learn how to use Java.
 
-A través de la consola, el usuario recibe una lista de juegos que tiene que seleccionar para, posteriormente, elegir uno.
+Through the console, the user receives a list of games to choose from and then selects one.
 
-## 🎮Juego 1
-Se piden por consola dos números y se indica si el primer número es mayor, menor o ambos números son iguales.
+## 🎮Game 1
+The user is asked to enter two numbers in the console, and the game will indicate whether the first number is greater than, less than, or equal to the second one.
 
-## 🎮Juego 2
-Se pide por consola un número y se indica si es par o impar.
+## 🎮Game 2
+The user is asked to enter a number in the console, and the game will indicate whether it is even or odd.
 
-## 🎮Juego 3
-Se piden por consola dos números y un operador matemático para realizar la operación.
+## 🎮Game 3
+The user is asked to enter two numbers and a mathematical operator in the console to perform the operation.
 
-## 🎮Juego 4
-Se piden dos números (la altura y el ancho) para representar un cuadrado.
+## 🎮Game 4
+The user is asked to enter two numbers (height and width) in the console to represent a square.
 
-## 🎮Juego 5
-Se pide un número (la altura) para representar un triángulo.
+## 🎮Game 5
+The user is asked to enter a number (height) in the console to represent a triangle.
 
-## ❗Información sobre la visualización
-Este pequeño proyecto se ha hecho con VS Code y la extensión para ejecutar Java en la consola, además de la instalación del JDK para la correcta visualización del código ejecutado.
+
+## ❗Information about the display
+This small project was made using VS Code and the extension to run Java in the console, as well as the installating of JDK to correctly display the executed code.
