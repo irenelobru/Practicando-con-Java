@@ -67,10 +67,10 @@ public class Main {
                 break;
         }
     
-    } 
-             
-        
+    }
         }
+
+        // FUNCIONES 
 
         /**
              * Compara dos números enteros y determinar si a es mayor, menor o igual que b.
@@ -109,6 +109,7 @@ public class Main {
          * Indica si un número es par o impar.
          * 
          * @param a es el número entero pedido por teclado.
+         * 
          */
 
         public static void EvenOdd(){
@@ -132,9 +133,8 @@ public class Main {
          * 
          * @param a es el primer número pedido.
          * @param b es el segundo número pedido.
+         * 
          */
-
-        // REVISAR LAS OPERACIONES 
 
         public static void Operation(){
             EntradaDeTeclado keyboard = new EntradaDeTeclado();
